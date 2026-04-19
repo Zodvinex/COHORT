@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box1{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1641654958798-2dee7f4c4474?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDh8fGZvcm11bGElMjAxJTIwY2FyfGVufDB8fDB8fHww);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+#box2{
+    height: 150px;
+    width: 200px;
+    background-color: rgb(116, 13, 13);
+
+
+}
+#box3{
+    height: 150px;
+    width: 200px;
+    background-color: rgb(94, 103, 15);
+
+}
+#box4{
+    height: 150px;
+    width: 200px;
+    background-color: rgb(19, 78, 16);
+
+}
+#box5{
+    height: 150px;
+    width: 200px;
+    background-color: rgb(92, 10, 74);
+
+}

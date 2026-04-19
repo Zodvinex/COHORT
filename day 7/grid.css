@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.images{
+    /* height: 100%; it takes full content of */ 
+    width: 100%;
+    background-color: rgb(195, 150, 96);
+    gap: 20px;
+    display: grid;
+    grid-template-areas: 
+    "a"
+    "b"
+    "c"
+    "d"
+    "e"
+    "f"
+    "g"
+    "h"
+    "i"
+    "j";
+}
+@media (min-width:1080px){
+    .images{
+    grid-template-areas: 
+    "a a b c"
+    "a a d e"
+    "f g j j"
+    "h i j j";
+    }
+}
+img{
+    width: 100%;
+    aspect-ratio: 16/9;   
+    background-color: aquamarine;
+    object-fit: cover;
+    border: 2px solid black;
+}
+img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.image-a{
+    grid-area: a;
+}
+.image-b{
+    grid-area: b;
+}
+.image-c{
+    grid-area: c;
+}
+.image-d{
+    grid-area: d;
+}
+.image-e{
+    grid-area: e;
+}
+.image-f{
+    grid-area: f;
+}
+.image-g{
+    grid-area: g;
+}
+.image-h{
+    grid-area: h;
+}
+.image-i{
+    grid-area: i;
+}
+.image-j{
+    grid-area: j;
+}

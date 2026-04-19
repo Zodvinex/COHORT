@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0 box-sizing border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+.card {
+  padding: 20px;
+  border: 2px solid rgb(220, 19, 19);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.card img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.card h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 100;
+  font-style: oblique;
+}/*# sourceMappingURL=scss.css.map */

@@ -1,0 +1,57 @@
+/* class . & id # */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.button-1{
+    background-color: rgb(164, 22, 22);
+    color: rgb(5, 238, 238);
+    transition: all ease-in-out .2s;
+    border-radius: 5px;
+    height: 30px;
+    width: 100px;
+    font-size: 15px;
+}
+.button-1:hover{
+    background-color: rgb(5, 238, 238);
+    color: rgb(164, 22, 22);
+    border-radius: 15px;
+}
+.button-2{
+    background-color: rgb(164, 22, 22);
+    color: rgb(5, 238, 238);
+    transition: all ease-in-out 0.5s;
+    height: 30px;
+    width: 100px;
+}
+.button-2:hover{
+    background-color: rgb(5, 238, 238);
+    color: rgb(164, 22, 22);
+    border-radius: 15px;
+}
+li::before{
+    content: "<";
+}
+li::after{
+    content: ">";
+}
+input:focus {
+    color: aqua;
+}
+.box{
+    height: 150px;
+    width: 200px;
+    border-radius: 45%;
+    background-image: url(https://images.unsplash.com/photo-1743094236265-b0b60fbcd419?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    transform: translate(100px, -10px);
+    transform: rotate(10deg);
+    transform: scale(0.8);
+    transform: skew(20deg,20deg);
+    transition: all ease-in-out 1s;
+}
+.box:hover{
+    transition: all ease-in-out 1s;
+    transform: scale(0.3);
+}

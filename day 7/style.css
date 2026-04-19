@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.parent{
+    background-color: rgb(103, 103, 193);
+    display: grid;
+    grid-template-areas:
+    "a a b"
+    "a a b"
+    "c c c";
+}
+.child{
+    background-color: rgb(90, 166, 61);
+    border: 2px solid black;
+}
+.child-a{
+    grid-area: a;
+    background-color: red;
+}
+.child-b{
+    grid-area: b; 
+    background-color: pink;
+}
+.child-c{
+    grid-area: c;
+    background-color: sandybrown;
+}
